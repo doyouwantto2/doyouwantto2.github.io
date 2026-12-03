@@ -1,7 +1,7 @@
 const DETAILS = [
   { label: "Country", value: "Viet Nam" },
 
-  { label: "Japanese", value: "N2, BJT" },
+  { label: "Japanese", value: "N2" },
 
   {
     label: "Technologies",
