@@ -1,1 +1,11 @@
-learn japanese + competitive programming
+Back in the day, I used to spend my free time translating light novels from English into Vietnamese. When my translation team needed someone who could work with Japanese but didn't have a Japanese translator, I decided to take on the challenge and start learning the language myself.
+
+Japanese was quite challenging at first, but over time, I gradually got used to it and began to enjoy the learning process.
+
+Later, a friend who was involved in national-level competitive programming competitions invited me to give competitive programming a try. I started with almost no knowledge of algorithms or problem-solving techniques. Although I still had a long way to go compared to them, the experience taught me a lot about approaching unfamiliar problems, thinking systematically, and learning through practice.
+
+Here are some platforms where I've been learning and practicing competitive programming:
+
+- LQDOJ: https://lqdoj.edu.vn/user/doyouwantto2
+- Codeforces: https://codeforces.com/profile/Remind-me
+- AtCoder: https://atcoder.jp/users/doyouwantto2

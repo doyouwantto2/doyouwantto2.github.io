@@ -11,7 +11,7 @@ export default function projectCard({ project }: Props) {
     <div class="w-full p-4 bg-gray-600 rounded-t-2xl">
       <div>
         <div class="flex flex-row justify-between items-center gap-3">
-          <p class="font-bold text-lg sm:text-2xl lg:text-3xl hover:underline">
+          <p class="font-bold text-lg sm:text-2xl lg:text-3xl text-yellow-200">
             {content.name}
           </p>
           <div

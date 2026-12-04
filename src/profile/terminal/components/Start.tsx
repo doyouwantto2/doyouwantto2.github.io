@@ -25,11 +25,11 @@ export default function Start(props: StartProps) {
           Welcome to my little corner on the internet.
         </p>
 
-        <p class="text-gray-500">
+        <i class="text-gray-200">
           <span class="text-green-500">#</span> Type{" "}
           <span class="text-yellow-400">help</span> in the terminal to see
           available commands.
-        </p>
+        </i>
       </div>
       {props.children}
     </div>

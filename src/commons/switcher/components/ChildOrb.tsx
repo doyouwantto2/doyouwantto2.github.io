@@ -132,7 +132,7 @@ export default function ChildOrb(props: ChildOrbProps) {
           >
             {props.name}
           </div>
-          <NeonRing baseDuration={10} hoverDuration={3} reverse />
+          <NeonRing baseDuration={12} hoverDuration={2} reverse />
         </div>
       </div>
     </a>

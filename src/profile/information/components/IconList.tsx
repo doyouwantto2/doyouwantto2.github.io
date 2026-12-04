@@ -11,20 +11,20 @@ export default function IconList() {
     <ul class="flex flex-row justify-around p-10 gap-10 md:gap-12">
       <li class="flex items-center gap-2">
         <a
-          href="https://github.com/doyouwantto2"
-          target="_blank"
-          rel="noopener noreferrer"
-          class={iconClass}
-          innerHTML={siGithub.svg}
-        />
-      </li>
-      <li class="flex items-center gap-2">
-        <a
           href="https://atcoder.jp/users/doyouwantto2"
           target="_blank"
           rel="noopener noreferrer"
           class={iconClass}
           innerHTML={renameSvgTitle(siCodeforces.svg, "AtCoder")}
+        />
+      </li>
+      <li class="flex items-center gap-2">
+        <a
+          href="https://github.com/doyouwantto2"
+          target="_blank"
+          rel="noopener noreferrer"
+          class={iconClass}
+          innerHTML={siGithub.svg}
         />
       </li>
       <li class="flex items-center gap-2">

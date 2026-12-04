@@ -6,12 +6,12 @@ const DETAILS = [
   {
     label: "Technologies",
     value:
-      "Tokio, Tauri, Astro, SolidJS, NodeJS, ReactJS, Ethereum, PostgreSQL, Neo4j, Docker",
+      "Tokio, NodeJS, ReactJS, PostgreSQL, Neo4j, Docker, Git, Actix, Diesel, Tauri",
   },
 
   {
     label: "Languages",
-    value: "Rust, C, C++, Ruby, HTML, CSS, TypeScript, JavaScript, Python, Nix",
+    value: "Rust, C, Ruby, HTML, CSS, TypeScript, JavaScript, Python",
   },
 
   {

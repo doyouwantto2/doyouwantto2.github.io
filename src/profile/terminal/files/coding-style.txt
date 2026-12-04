@@ -1,3 +1,1 @@
-I'm a FP guy (Function Programming). I love how math was integrated to solved a bigger picture, where the boundary between math and computer science become transparent. 
-
-When coding with Rust, Typescript or Python I like how it 
+I'm very focused on maintainability, so functional programming is the way I handle things, especially with Rust and TypeScript, which have rich type systems. Python can be a choice, but I'm not as interested in it.

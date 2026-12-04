@@ -164,7 +164,7 @@ export default function Switcher({ currentPath }: { currentPath: string }) {
               open={open()}
               name={current()?.name ?? ""}
             />
-            <NeonRing baseDuration={14} hoverDuration={3} />
+            <NeonRing baseDuration={12} hoverDuration={2} />
           </div>
         </div>
 
