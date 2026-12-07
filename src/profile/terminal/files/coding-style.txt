@@ -1,1 +1,1 @@
-I'm very focused on maintainability, so functional programming is the way I handle things, especially with Rust and TypeScript, which have rich type systems. Python can be a choice, but I'm not as interested in it.
+I'm kinda care about maintainability, so functional programming is the often way I handle things, especially with rich type-system languages such as Rust and TypeScript.
