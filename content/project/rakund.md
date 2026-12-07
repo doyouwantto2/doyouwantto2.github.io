@@ -11,7 +11,7 @@ pubDate: 2026-4-17
 
 ## Introduction
 
-I first learned to play piano on a computer keyboard rather than a real one. The more I knew, the more I wondered who gets left out when playing music depends on being able to see the keyboard, such as blind people. That question back then eventually become this project.
+I first learned to play piano on a [computer keyboard](https://www.everyonepiano.com/) rather than a real one. The more I knew, the more I wondered who gets left out when playing music depends on being able to see the keyboard, such as blind people. That question back then eventually become this project.
 
 ## Early challenges
 
