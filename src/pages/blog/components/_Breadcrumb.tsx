@@ -12,13 +12,13 @@ export default function Breadcrumb({ link, name, id, title }: BreadcrumbProps) {
   return (
     <div>
       <a class={linkClass} href={`/${link}`}>
-        <span class="text-yellow-200"> {name}</span>
+        {name}
       </a>
       {title && (
         <>
           {" > "}
           <a class={linkClass} href={`/${link}/${id}`}>
-            <span class="text-yellow-200"> {title}</span>
+            {title}
           </a>
         </>
       )}
