@@ -38,7 +38,7 @@ export default function IconList() {
       </li>
       <li class="flex items-center gap-2">
         <a
-          href="mailto:emiya2467@gmail.com"
+          href="mailto:tinhphong2580@gmail.com"
           target="_blank"
           rel="noopener noreferrer"
           class={iconClass}
