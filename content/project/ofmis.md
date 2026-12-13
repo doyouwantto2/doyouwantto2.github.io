@@ -5,9 +5,7 @@ description: "Multi-agent system where small LLM agents hunt for vulnerabilities
 url: "https://github.com/doyouwantto2/ofmis"
 stack:
   - "Python"
-  - "FastAPI"
-  - "PostgreSQL"
-  - "Ollama"
+  - "SQL"
 pubDate: 2026-12-4
 ---
 
