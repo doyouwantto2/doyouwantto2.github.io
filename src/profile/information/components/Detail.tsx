@@ -5,13 +5,12 @@ const DETAILS = [
 
   {
     label: "Technologies",
-    value:
-      "Tokio, NodeJS, ReactJS, PostgreSQL, Neo4j, Docker, Git, Actix, Diesel, Tauri",
+    value: "Tokio, NodeJS, ReactJS, PostgreSQL, Docker, Actix, Diesel, Tauri",
   },
 
   {
     label: "Languages",
-    value: "Rust, C, Ruby, HTML, CSS, TypeScript, JavaScript, Python",
+    value: "Rust, C, Ruby, TypeScript, JavaScript, Python",
   },
 
   {
@@ -22,7 +21,7 @@ const DETAILS = [
 
   {
     label: "Target",
-    value: "Working in Japan as a backend engineer",
+    value: "Working in Japan as a Backend Engineer",
   },
 
   { label: "OS", value: "NixOS, Debian" },

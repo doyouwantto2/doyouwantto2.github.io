@@ -83,4 +83,4 @@ A few things I want to try next:
 
 And of course, run it across many real machines instead of one GPU box, since that's the setup the whole client–server design was made for.
 
-[Github](https://github.com/doyouwantto2/ofmis)
+[Github](https://github.com/doyouwantto2/ofmis) *(private repository)*
