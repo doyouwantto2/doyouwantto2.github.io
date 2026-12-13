@@ -5,8 +5,8 @@ export default function FaceImg() {
     <div class="flex flex-col items-center gap-4 sm:gap-5 md:gap-6 lg:gap-8">
       <div class="relative">
         <div
-          class="absolute inset-0 rounded-full blur-2xl opacity-40
-                 bg-gradient-to-br from-green-400/60 to-emerald-500/40
+          class="absolute inset-0 rounded-full opacity-40
+                 bg-linear-to-br from-green-400/60 to-emerald-500/40
                  scale-90"
         />
         <img
