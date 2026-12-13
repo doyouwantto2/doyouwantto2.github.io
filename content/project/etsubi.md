@@ -2,7 +2,7 @@
 id: "etsubi"
 name: "Etsubi"
 description: "A forum on Japanese and Vietnamese cultures for students."
-url: "https://etsubi.com"
+url: "https://etsubi.net"
 stack:
   - "HTML"
   - "CSS"
