@@ -1,1 +1,1 @@
-I'm very focus on maintainability, so functional programming is the often way I handle things, especially with rich type-system languages such as Rust and TypeScript.
+I'm very focus on maintainability, so functional programming is how I handle things, especially with rich type-system languages such as Rust and TypeScript.
