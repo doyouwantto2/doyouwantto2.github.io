@@ -8,6 +8,7 @@ stack:
   - "CSS"
   - "Javascript"
   - "Rust"
+  - "SQL"
 pubDate: 2026-10-10
 ---
 
