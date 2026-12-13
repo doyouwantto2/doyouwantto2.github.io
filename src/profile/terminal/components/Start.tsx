@@ -35,7 +35,7 @@ export default function Start(props: StartProps) {
 
         <i class="text-gray-200">
           <span class="text-green-500">#</span> Click{" "}
-          <span class="text-yellow-400">Home</span> button to open the menu
+          <span class="text-yellow-400">Home</span> button to open the menu.
         </i>
       </div>
       {props.children}
